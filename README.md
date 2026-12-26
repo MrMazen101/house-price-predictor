@@ -5,7 +5,7 @@
 Estimates the price of a home in the Boston suburbs from its number of rooms, the poverty level of the neighbourhood
 and the class sizes in local schools.
 
-![Dashboard](docs/dashboard.png)
+![The estimate changes with rooms, poverty level and class size](docs/demo.gif)
 
 ## Results
 
